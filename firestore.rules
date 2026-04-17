@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      // Tout le monde peut lire (pour le classement)
+      allow read: if true;
+      // N'importe qui peut créer/modifier (pas d'auth Firebase nécessaire)
+      allow write: if true;
+    }
+  }
+}
