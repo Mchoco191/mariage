@@ -9,7 +9,6 @@ const firebaseConfig = {
  apiKey: "AIzaSyCqbtLJDg0K2J3-mUrNo_HJ3G3J9cNUspc",
   authDomain: "elina-marius-wedding.firebaseapp.com",
   projectId: "elina-marius-wedding",
-  storageBucket: "elina-marius-wedding.firebasestorage.app",
   messagingSenderId: "525858973056",
   appId: "1:525858973056:web:ff00d4d8faccfecececd65"
 };
